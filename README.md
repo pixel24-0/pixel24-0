@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Farbod 👋
+# Hi, I'm pixel24-0 👋
 
 **Full-Stack Developer** — I build complete products end-to-end: from the Django API and the database to the last pixel of the UI.
 
