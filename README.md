@@ -20,6 +20,7 @@ I focus on **Python / Django** on the backend and **vanilla JavaScript** on the 
 | **[taskflow-api](https://github.com/pixel24-0/taskflow-api)** | Task-management JSON API written by hand on plain Django (no DRF) — token auth, ownership scoping, filters, pagination, stats | Django 5 · SQLite |
 | **[urlshot](https://github.com/pixel24-0/urlshot)** | Production-minded URL shortener API — custom aliases, expiry, click analytics | FastAPI · SQLite |
 | **[weather-cli](https://github.com/pixel24-0/weather-cli)** | Zero-dependency weather CLI on the free Open-Meteo API — installable, fully offline-tested | Python 3 stdlib |
+| **[kali-zsh-toolkit](https://github.com/pixel24-0/kali-zsh-toolkit)** | Zsh configuration suite + sysadmin shell toolkit for Kali/Debian — 5 prompt themes (incl. poison-tree), 7 scripts with dry-run-first safety, one-command installer, 50+ CI checks | Zsh · Bash · ShellCheck CI |
 
 ## 🛠 Tech stack
 
@@ -40,7 +41,8 @@ I focus on **Python / Django** on the backend and **vanilla JavaScript** on the 
 
 ## 🌱 How I work
 
-- **Tests first for APIs** — my Django suites cover auth, permissions and edge cases (94 + 21 + 11 + 13 tests across my repos)
+- **Tests first for APIs** — my Django/FastAPI suites cover auth, permissions and edge cases (94 + 21 + 11 + 13 tests across my repos), plus a 50+-check offline shell suite for my Linux toolkit
+- **Systems fluency** — I live in the terminal: my Kali/Debian toolkit is ShellCheck-clean, dry-run-first and CI-gated
 - **Real deployment** — my projects ship with cPanel and nginx/gunicorn deployment recipes, not just `runserver`
 - **CI on every push** — GitHub Actions runs the full suite on Python 3.11/3.12
 - **Bilingual docs** — every repo has English + Persian documentation
