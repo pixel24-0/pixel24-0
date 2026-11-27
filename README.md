@@ -1,0 +1,58 @@
+<div align="center">
+
+# Hi, I'm Farbod 👋
+
+**Full-Stack Developer** — I build complete products end-to-end: from the Django API and the database to the last pixel of the UI.
+
+I focus on **Python / Django** on the backend and **vanilla JavaScript** on the frontend — I like understanding what frameworks do for me before letting them do it.
+
+[![Email](https://img.shields.io/badge/email-syx4000.s%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:syx4000.s@gmail.com)
+
+</div>
+
+---
+
+## 🔭 What I'm building
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[sabzlearn-fullstack](https://github.com/pixel24-0/sabzlearn-fullstack)** | Complete e-learning platform: OTP auth, cart + coupons, orders, wallet, tickets, sandbox payments, admin console — 60+ API endpoints, 94 tests, deployed recipes for cPanel/VPS | Django 5 · Vanilla JS · SQLite |
+| **[taskflow-api](https://github.com/pixel24-0/taskflow-api)** | Task-management JSON API written by hand on plain Django (no DRF) — token auth, ownership scoping, filters, pagination, stats | Django 5 · SQLite |
+| **[urlshot](https://github.com/pixel24-0/urlshot)** | Production-minded URL shortener API — custom aliases, expiry, click analytics | FastAPI · SQLite |
+| **[weather-cli](https://github.com/pixel24-0/weather-cli)** | Zero-dependency weather CLI on the free Open-Meteo API — installable, fully offline-tested | Python 3 stdlib |
+
+## 🛠 Tech stack
+
+**Backend** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&logoWidth=15) ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white&logoWidth=15) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&logoWidth=15) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&logoWidth=15)
+
+**Frontend** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&logoWidth=15) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&logoWidth=15) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&logoWidth=15) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white&logoWidth=15)
+
+**Practices** ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&logoWidth=15) ![GitHub Actions](https://img.shields.io/badge/CI%2FGitHub_Actions-2088FF?logo=githubactions&logoColor=white&logoWidth=15) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white&logoWidth=15) ![REST](https://img.shields.io/badge/REST_API-16a34a) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&logoWidth=15)
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=pixel24-0&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pixel24-0&layout=compact&hide_border=true" alt="Top languages" height="165"/>
+
+</div>
+
+## 🌱 How I work
+
+- **Tests first for APIs** — my Django suites cover auth, permissions and edge cases (94 + 21 + 11 + 13 tests across my repos)
+- **Real deployment** — my projects ship with cPanel and nginx/gunicorn deployment recipes, not just `runserver`
+- **CI on every push** — GitHub Actions runs the full suite on Python 3.11/3.12
+- **Bilingual docs** — every repo has English + Persian documentation
+
+---
+
+<div align="center">
+
+### 📫 Reach me
+
+[![Email](https://img.shields.io/badge/syx4000.s%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syx4000.s@gmail.com)
+
+*فارسی‌زبان هستم — اگر پروژه‌ای دارید، خوشحال می‌شوم صحبت کنیم.*
+
+</div>
