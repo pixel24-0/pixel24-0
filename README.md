@@ -17,6 +17,7 @@ I focus on **Python / Django** on the backend and **vanilla JavaScript** on the 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[sabzlearn-frontend](https://github.com/pixel24-0/sabzlearn-frontend)** | RTL Persian e-learning storefront — 17 pages, vanilla ES6 modules, no framework, no build step · the Django 5 backend behind it (60+ endpoints, 94 tests) is sold separately | Vanilla JS · HTML/CSS |
+| **[osintforge](https://github.com/pixel24-0/osintforge)** | Deep OSINT framework for Kali — 20 live modules (hand-rolled DNS+DoH, 6-source subdomain enum, takeover fingerprints, darkweb via Tor, BTC on-chain, EXIF geoint), stdlib-only, JSON/HTML reports, 20 CI tests | Python 3 stdlib |
 | **[taskflow-api](https://github.com/pixel24-0/taskflow-api)** | Task-management JSON API written by hand on plain Django (no DRF) — token auth, ownership scoping, filters, pagination, stats | Django 5 · SQLite |
 | **[urlshot](https://github.com/pixel24-0/urlshot)** | Production-minded URL shortener API — custom aliases, expiry, click analytics | FastAPI · SQLite |
 | **[weather-cli](https://github.com/pixel24-0/weather-cli)** | Zero-dependency weather CLI on the free Open-Meteo API — installable, fully offline-tested | Python 3 stdlib |
