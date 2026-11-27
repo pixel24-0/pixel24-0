@@ -16,11 +16,11 @@ I focus on **Python / Django** on the backend and **vanilla JavaScript** on the 
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[sabzlearn-fullstack](https://github.com/pixel24-0/sabzlearn-fullstack)** | Complete e-learning platform: OTP auth, cart + coupons, orders, wallet, tickets, sandbox payments, admin console — 60+ API endpoints, 94 tests, deployed recipes for cPanel/VPS | Django 5 · Vanilla JS · SQLite |
+| **[sabzlearn-frontend](https://github.com/pixel24-0/sabzlearn-frontend)** | RTL Persian e-learning storefront — 17 pages, vanilla ES6 modules, no framework, no build step · the Django 5 backend behind it (60+ endpoints, 94 tests) is sold separately | Vanilla JS · HTML/CSS |
 | **[taskflow-api](https://github.com/pixel24-0/taskflow-api)** | Task-management JSON API written by hand on plain Django (no DRF) — token auth, ownership scoping, filters, pagination, stats | Django 5 · SQLite |
 | **[urlshot](https://github.com/pixel24-0/urlshot)** | Production-minded URL shortener API — custom aliases, expiry, click analytics | FastAPI · SQLite |
 | **[weather-cli](https://github.com/pixel24-0/weather-cli)** | Zero-dependency weather CLI on the free Open-Meteo API — installable, fully offline-tested | Python 3 stdlib |
-| **[kali-zsh-toolkit](https://github.com/pixel24-0/kali-zsh-toolkit)** | Zsh configuration suite + sysadmin shell toolkit for Kali/Debian — 5 prompt themes (incl. poison-tree), 7 scripts with dry-run-first safety, one-command installer, 50+ CI checks | Zsh · Bash · ShellCheck CI |
+| **[kali-zsh-toolkit](https://github.com/pixel24-0/kali-zsh-toolkit)** | The XXXTENTACION zsh toolkit for Kali — my original rc verbatim: blood-red responsive tree, VPN-aware prompt, `st`, hack cheat sheet — plus pentest helpers, 7 sysadmin scripts, 6 themes, one-command installer, 57 CI checks | Zsh · Bash · ShellCheck CI |
 
 ## 🛠 Tech stack
 
