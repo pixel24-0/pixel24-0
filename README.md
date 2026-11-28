@@ -60,3 +60,22 @@ I focus on **Python / Django** on the backend and **vanilla JavaScript** on the 
 *فارسی‌زبان هستم — اگر پروژه‌ای دارید، خوشحال می‌شوم صحبت کنیم.*
 
 </div>
+
+---
+
+<div dir="rtl" align="right">
+
+## درباره‌ی من به فارسی
+
+سلام! من توسعه‌دهنده‌ی فول‌استک هستم؛ در بک‌اند با **Python، Django و FastAPI** و در فرانت‌اند با **جاوااسکریپت خالص** کار می‌کنم. برای همه‌ی پروژه‌هایم تست و CI می‌گذارم و مستندات را دو زبانه می‌نویسم؛ و از محصولی لذت می‌برم که از API تا آخرین پیکسل UI را خودم ساخته باشم.
+
+**چند پروژه‌ی منتخب:**
+
+- [sabzlearn-frontend](https://github.com/pixel24-0/sabzlearn-frontend) — فروشگاه آموزشی فارسیِ راست‌به‌چپ با ۱۷ صفحه، فقط با جاوااسکریپت خالص
+- [osintforge](https://github.com/pixel24-0/osintforge) — فریم‌ورک OSINT برای کالی لینوکس با ۲۰ ماژول زنده (DNS، ساب‌دامین، دارک‌وب و…)
+- [windows-desktop-cleaner](https://github.com/pixel24-0/windows-desktop-cleaner) — مرتب‌ساز و پاک‌کن دسکتاپ ویندوز ۱۰/۱۱ با PowerShell خالص و قابلیت برگشت
+- [taskflow-api](https://github.com/pixel24-0/taskflow-api) — API مدیریت تسک، دست‌نویس روی Django و بدون DRF
+
+اگر پروژه یا همکاری خوبی دارید، از طریق [ایمیل](mailto:syx4000.s@gmail.com) در خدمتم.
+
+</div>
