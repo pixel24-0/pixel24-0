@@ -6,6 +6,8 @@
 
 I focus on **Python / Django** on the backend and **vanilla JavaScript** on the frontend — I like understanding what frameworks do for me before letting them do it.
 
+**Latest:** [winfolio](https://github.com/pixel24-0/winfolio) — my resume as a Windows-style desktop OS in the browser (16 working apps, Persian RTL, zero dependencies) · [try it live](https://pixel24-0.github.io/winfolio/)
+
 [![Email](https://img.shields.io/badge/email-syx4000.s%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:syx4000.s@gmail.com)
 
 </div>
@@ -16,6 +18,7 @@ I focus on **Python / Django** on the backend and **vanilla JavaScript** on the 
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| **[winfolio](https://github.com/pixel24-0/winfolio)** | Interactive resume as a Windows-style desktop OS in the browser — boot screen, start menu with search, real window manager (drag / maximize / minimize / resize), 16 working apps (calculator, notepad, todo, paint, file explorer, terminal, world clock, task manager, Snake, 2048…), Persian RTL UI, custom Lion-and-Sun flag in pure SVG, everything in `localStorage` · zero dependencies, no build step | Vanilla JS · CSS |
 | **[sabzlearn-frontend](https://github.com/pixel24-0/sabzlearn-frontend)** | RTL Persian e-learning storefront — 17 pages, vanilla ES6 modules, no framework, no build step · the Django 5 backend behind it (60+ endpoints, 94 tests) is sold separately | Vanilla JS · HTML/CSS |
 | **[osintforge](https://github.com/pixel24-0/osintforge)** | Deep OSINT framework for Kali — 20 live modules (hand-rolled DNS+DoH, 6-source subdomain enum, takeover fingerprints, darkweb via Tor, BTC on-chain, EXIF geoint), stdlib-only, JSON/HTML reports, 20 CI tests | Python 3 stdlib |
 | **[windows-desktop-cleaner](https://github.com/pixel24-0/windows-desktop-cleaner)** | One-click desktop cleaner + file manager for Windows 10/11 (all versions): type-based Desktop/Downloads organizer with undo, safe junk cleanup (dry-run, whitelist-only deletes), MD5 duplicate finder, disk/startup reports, privacy wipe, one-command weekly task. Pure PowerShell 5.1, AST-validated CI on Windows runners | PowerShell 5.1 |
@@ -71,6 +74,7 @@ I focus on **Python / Django** on the backend and **vanilla JavaScript** on the 
 
 **چند پروژه‌ی منتخب:**
 
+- [winfolio](https://github.com/pixel24-0/winfolio) — رزومهٔ تعاملی به سبک ویندوز: میزکاری کامل در مرورگر با ۱۶ برنامهٔ واقعی، منوی شروع و مدیریت پنجره‌ها، فقط با جاوااسکریپت خالص ([نسخهٔ زنده](https://pixel24-0.github.io/winfolio/))
 - [sabzlearn-frontend](https://github.com/pixel24-0/sabzlearn-frontend) — فروشگاه آموزشی فارسیِ راست‌به‌چپ با ۱۷ صفحه، فقط با جاوااسکریپت خالص
 - [osintforge](https://github.com/pixel24-0/osintforge) — فریم‌ورک OSINT برای کالی لینوکس با ۲۰ ماژول زنده (DNS، ساب‌دامین، دارک‌وب و…)
 - [windows-desktop-cleaner](https://github.com/pixel24-0/windows-desktop-cleaner) — مرتب‌ساز و پاک‌کن دسکتاپ ویندوز ۱۰/۱۱ با PowerShell خالص و قابلیت برگشت
